@@ -1,2 +1,4 @@
--e *
+*
+!private/
+!public/
 !.gitignore
